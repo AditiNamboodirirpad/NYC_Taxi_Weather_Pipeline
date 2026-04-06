@@ -27,7 +27,7 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Then fill in the credentials. Ask me (Rory) for the shared values:
+Then fill in the credentials:
 - `NOAA_API_TOKEN` — free token from NOAA
 - `MONGO_URI` — our shared MongoDB Atlas connection string
 - `GCP_PROJECT_ID`, `GCS_BUCKET_NAME` — our GCP project info
@@ -54,7 +54,7 @@ This does everything end-to-end:
 1. Downloads 12 monthly Parquet files from the NYC TLC website (~600 MB)
 2. Fetches 2023 weather data from the NOAA API
 3. Uploads all raw data to our GCS bucket
-4. Samples 500K taxi records and loads them into MongoDB
+4. Samples ~700K taxi records and loads them into MongoDB
 5. Loads 365 days of weather data into MongoDB
 6. Runs the MongoDB aggregation pipelines (data fusion + analytics)
 7. Verifies everything is in place

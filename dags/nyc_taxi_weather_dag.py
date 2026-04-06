@@ -32,7 +32,7 @@ SCRIPTS_DIR = os.path.join(os.path.dirname(__file__), "..", "scripts")
 
 # Default DAG arguments
 default_args = {
-    "owner": "nyc-taxi-weather-team",
+    "owner": "Aditi Namboodiripad",
     "depends_on_past": False,
     "email_on_failure": False,
     "email_on_retry": False,
