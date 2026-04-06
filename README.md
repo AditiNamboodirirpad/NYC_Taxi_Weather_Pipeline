@@ -11,7 +11,7 @@ Built with **Apache Airflow**, **Google Cloud Storage**, **MongoDB Atlas**, **Ap
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/rorymackintosh/nyc-taxi-weather-pipeline.git
+git clone https://github.com/AditiNamboodirirpad/NYC_Taxi_Weather_Pipeline.git
 cd nyc-taxi-weather-pipeline
 ```
 
