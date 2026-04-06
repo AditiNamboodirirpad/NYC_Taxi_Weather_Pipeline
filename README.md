@@ -6,7 +6,7 @@ Built with **Apache Airflow**, **Google Cloud Storage**, **MongoDB Atlas**, **Ap
 
 ---
 
-## Getting Started (for teammates)
+## Getting Started
 
 ### 1. Clone the repo
 
