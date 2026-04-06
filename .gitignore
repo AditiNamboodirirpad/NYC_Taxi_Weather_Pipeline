@@ -136,7 +136,14 @@ celerybeat.pid
 
 # Environments
 .env
+
+# GCP service account keys
+*.json
 .envrc
+
+# Pipeline-specific
+data/           # downloaded TLC Parquet files (~600 MB, too large to commit)
+logs/           # Airflow task logs
 .venv
 env/
 venv/
